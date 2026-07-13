@@ -1,0 +1,83 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Base surfaces — deep instrument-panel navy, not pure black */
+  --ink: #10141b;
+  --bg: #10141b;
+  --sidebar-bg: #161b24;
+  --surface: #1c2330;
+  --surface2: #232b3a;
+
+  /* Signal amber — the one warm, bold accent */
+  --amber: #e8a33d;
+  --amber-soft: #f2c06e;
+  --amber-deep: #b9791f;
+  --amber-wash: rgba(232, 163, 61, 0.1);
+
+  /* Wire / hairline borders, amber-tinted so panels feel wired together */
+  --border: rgba(232, 163, 61, 0.12);
+  --border2: rgba(232, 163, 61, 0.24);
+
+  /* Text */
+  --text: #eef1f6;
+  --text2: #b9c2d1;
+  --muted: #7c8698;
+  --muted2: #4f5867;
+
+  /* Message bubbles — transmitted (own) vs received (other) */
+  --msg-own: var(--amber);
+  --msg-other: var(--surface2);
+  --msg-own-text: #17110a;
+  --msg-other-text: #cfd6e2;
+
+  --online: #55d18a;
+  --offline: #4a5262;
+
+  --radius: 10px;
+  --radius-sm: 7px;
+  --radius-xs: 4px;
+  --shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 16px 56px rgba(0, 0, 0, 0.55);
+
+  --ff-display: "Space Grotesk", sans-serif;
+  --ff: "Inter", sans-serif;
+  --ff-mono: "IBM Plex Mono", monospace;
+}
+
+html,
+body {
+  width: 100%;
+  overflow: hidden;
+  height: 100%;
+}
+body {
+  font-family: var(--ff);
+  background: var(--bg);
+  color: var(--text);
+  height: 100vh;
+}
+input,
+button,
+textarea,
+select {
+  font-family: var(--ff);
+}
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border2);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--amber);
+}
